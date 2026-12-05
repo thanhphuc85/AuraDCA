@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-10-24",
-    "timestamp": "2026-10-24T02:45:29.784Z",
-    "priceUsd": 80861,
-    "source": "coingecko_btc_spot"
-  },
-  {
-    "date": "2026-10-24",
     "timestamp": "2026-10-24T03:00:45.989Z",
     "priceUsd": 80873,
     "source": "coingecko_btc_spot"
@@ -3597,6 +3591,12 @@
     "date": "2026-12-05",
     "timestamp": "2026-12-05T17:14:26.982Z",
     "priceUsd": 43088,
+    "source": "coingecko_btc_spot"
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T23:16:18.990Z",
+    "priceUsd": 43004,
     "source": "coingecko_btc_spot"
   }
 ]
