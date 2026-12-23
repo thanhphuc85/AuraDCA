@@ -122184,5 +122184,31 @@
       "transferId": "b7fc87fb-f7ab-4cd2-96d4-d0b0c4e4fa56",
       "settleStatus": "received"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T15:48:06.444Z",
+    "status": "simulated",
+    "simulated": true,
+    "requestedAmountUsdc": "1.000000",
+    "clampedAmountUsdc": "1.000000",
+    "boundBy": "user_schedule",
+    "tokenOut": "cirBTC",
+    "reasoning": "Rate-based DCA: 1 active user(s), executing ~1.000000 USDC this run (0.000000 live + 1.000000 paper).",
+    "amountOut": "0.00002135",
+    "priceUsd": 46847.2072554133,
+    "walletUsdcBalance": "144.184089885631584863",
+    "message": "[SIMULATED] Arc cirBTC route offline — paper-filled 0.00002135 cirBTC for 1.000000 USDC at $46847.21/cirBTC (no on-chain swap; real funds untouched)",
+    "x402": {
+      "resource": "/api/x402-brief",
+      "amountUsdcAtomic": "1000",
+      "payer": "0x61e7Ae336F7Eb7F8517dE4F19963D88dFD9161eC",
+      "payTo": "0xcAf34080F47f576F923962AD04dD7ddd86d8d85f",
+      "settled": true,
+      "mode": "settled",
+      "via": "http",
+      "transferId": "159c22a9-3ba0-433c-90f1-f6b878f977e0",
+      "settleStatus": "received"
+    }
   }
 ]
